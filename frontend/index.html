@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📊 Lead Management CRM</h1>
+
+<!-- ADD LEAD FORM -->
+<div class="form-container">
+    <h2>Add New Lead</h2>
+    <form id="leadForm">
+        <input type="text" id="name" placeholder="Client Name" required>
+        <input type="email" id="email" placeholder="Client Email" required>
+        <input type="text" id="source" placeholder="Lead Source (Website)" required>
+
+        <select id="status">
+            <option value="New">New</option>
+            <option value="Contacted">Contacted</option>
+            <option value="Converted">Converted</option>
+        </select>
+
+        <textarea id="notes" placeholder="Notes / Follow-up"></textarea>
+
+        <button type="submit">Add Lead</button>
+    </form>
+</div>
+
+<!-- LEAD LIST -->
+<div class="table-container">
+    <h2>Leads List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Source</th>
+                <th>Status</th>
+                <th>Notes</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="leadTableBody">
+            <!-- Leads will appear here -->
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
